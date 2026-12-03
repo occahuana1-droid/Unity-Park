@@ -1,0 +1,17 @@
+Torre A · Unity Park — Modelo LOD 350 para Revit
+
+Archivos
+- Torre_A_15P_LOD350_IFC2x3_Revit.ifc  -> recomendado para Revit (IFC2x3 Coordination View).
+- Torre_A_15P_LOD350.ifc               -> IFC4 (mismo modelo, mismos GlobalId).
+
+Cómo abrirlo en Revit (2020 o posterior)
+1. Archivo > Abrir > IFC  (o Insertar > Vincular IFC para usarlo como referencia en otro proyecto).
+2. Seleccionar Torre_A_15P_LOD350_IFC2x3_Revit.ifc. Unidades: metros.
+3. Niveles: PISO 01 a PISO 15 y AZOTEA (techo N.S.L. de cada nivel).
+4. Propiedades de cada elemento (Propiedades > Parámetros IFC):
+   - TorreA_Trazabilidad: piso, sector, código, plano fuente, f'c, volumen, encofrado, actividad 4D y fecha.
+   - TorreA_5D_Acero: kg de acero (longitudinal, estribos, malla), partida, costo y estado del dato.
+   - TorreA_Seccion: sección rotulada de vigas.
+
+Contenido: 1,763 elementos (vigas, columnas, placas, losas, tramos y descansos de escalera) en 16 niveles.
+Losas dibujadas con 0.20 m; el metrado usa 0.08 m³/m² (aligerado) y 0.15 m (prelosa maciza).

@@ -1,0 +1,19 @@
+Torre A · Unity Park — Modelo de planificación (aplicación web instalable)
+
+CÓMO PUBLICARLA (una vez)
+Sube TODA esta carpeta a cualquier hosting con HTTPS (GitHub Pages, Netlify, Cloudflare Pages, el servidor de la empresa).
+Para probar en tu PC: en la carpeta, ejecuta  python -m http.server 8000  y abre http://localhost:8000
+
+CÓMO INSTALARLA
+- Android (Chrome): menú ⋮ > «Instalar aplicación» / «Añadir a pantalla de inicio».
+- iPhone/iPad (Safari): botón Compartir > «Añadir a pantalla de inicio».
+- PC (Chrome/Edge): icono de instalar en la barra de direcciones.
+Después de la primera apertura funciona sin conexión.
+
+USO
+- «Cargar Excel» abre un libro nuevo; queda guardado en ese dispositivo y se recuerda al reabrir.
+- La aplicación NO sincroniza el Excel entre dispositivos: cada dispositivo guarda el suyo. Para que todos vean lo mismo, actualiza el Excel que viene dentro (index.html) o usa el enlace compartido de claude.ai.
+- Cuando publiques una versión nueva, cambia el número de «const V' en sw.js (torrea-v2 → torrea-v3) para que los dispositivos la descarguen.
+- El modelo LOD 350 para Revit se descarga con «Descargar LOD 350 (Revit)» (archivos en la carpeta descargas).
+
+NOTA: esto es una aplicación web (PWA), no un APK ni un IPA de tienda.
